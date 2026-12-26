@@ -1,0 +1,524 @@
+[
+  {
+    "id": "usda-168409",
+    "name": "Огурец с кожурой, сырой",
+    "preparation": "raw",
+    "density": null,
+    "nutrition": {
+      "carbohydrate": "3.63",
+      "energy": "15",
+      "fat": "0.11",
+      "protein": "0.65"
+    },
+    "source": {
+      "name": "USDA FoodData Central / SR Legacy",
+      "license": "CC0-1.0",
+      "revision": "2018-04; fetched 2026-10-28; nutrients-v2",
+      "externalId": "168409",
+      "quality": "referenceChecked"
+    },
+    "micronutrients": {
+      "fiber": "0.5",
+      "sugars": "1.67",
+      "sodium": "2",
+      "calcium": "16",
+      "iron": "0.28",
+      "magnesium": "13",
+      "potassium": "147",
+      "vitaminC": "2.8"
+    }
+  },
+  {
+    "id": "usda-168878",
+    "name": "Рис белый длиннозёрный, варёный",
+    "preparation": "cooked",
+    "density": null,
+    "nutrition": {
+      "protein": "2.69",
+      "fat": "0.28",
+      "carbohydrate": "28.17",
+      "energy": "130"
+    },
+    "source": {
+      "name": "USDA FoodData Central / SR Legacy",
+      "license": "CC0-1.0",
+      "revision": "2018-04; fetched 2026-10-28; nutrients-v2",
+      "externalId": "168878",
+      "quality": "referenceChecked"
+    },
+    "micronutrients": {
+      "fiber": "0.4",
+      "sugars": "0.05",
+      "sodium": "1",
+      "calcium": "10",
+      "iron": "1.2",
+      "magnesium": "12",
+      "potassium": "35",
+      "vitaminC": "0"
+    }
+  },
+  {
+    "id": "usda-170438",
+    "name": "Картофель варёный без соли, мякоть",
+    "preparation": "cooked",
+    "density": null,
+    "nutrition": {
+      "carbohydrate": "20.13",
+      "energy": "87",
+      "fat": "0.1",
+      "protein": "1.87"
+    },
+    "source": {
+      "name": "USDA FoodData Central / SR Legacy",
+      "license": "CC0-1.0",
+      "revision": "2018-04; fetched 2026-10-28; nutrients-v2",
+      "externalId": "170438",
+      "quality": "referenceChecked"
+    },
+    "micronutrients": {
+      "fiber": "1.8",
+      "sugars": "0.91",
+      "sodium": "4",
+      "calcium": "5",
+      "iron": "0.31",
+      "magnesium": "22",
+      "potassium": "379",
+      "vitaminC": "13"
+    }
+  },
+  {
+    "id": "usda-170457",
+    "name": "Помидор красный, сырой",
+    "preparation": "raw",
+    "density": null,
+    "nutrition": {
+      "carbohydrate": "3.89",
+      "energy": "18",
+      "fat": "0.2",
+      "protein": "0.88"
+    },
+    "source": {
+      "name": "USDA FoodData Central / SR Legacy",
+      "license": "CC0-1.0",
+      "revision": "2018-04; fetched 2026-10-28; nutrients-v2",
+      "externalId": "170457",
+      "quality": "referenceChecked"
+    },
+    "micronutrients": {
+      "fiber": "1.2",
+      "sugars": "2.63",
+      "sodium": "5",
+      "calcium": "10",
+      "iron": "0.27",
+      "magnesium": "11",
+      "potassium": "237",
+      "vitaminC": "13.7"
+    }
+  },
+  {
+    "id": "usda-170686",
+    "name": "Гречневая крупа обжаренная, варёная",
+    "preparation": "cooked",
+    "density": null,
+    "nutrition": {
+      "fat": "0.62",
+      "carbohydrate": "19.94",
+      "energy": "92",
+      "protein": "3.38"
+    },
+    "source": {
+      "name": "USDA FoodData Central / SR Legacy",
+      "license": "CC0-1.0",
+      "revision": "2018-04; fetched 2026-10-28; nutrients-v2",
+      "externalId": "170686",
+      "quality": "referenceChecked"
+    },
+    "micronutrients": {
+      "fiber": "2.7",
+      "sugars": "0.9",
+      "sodium": "4",
+      "calcium": "7",
+      "iron": "0.8",
+      "magnesium": "51",
+      "potassium": "88",
+      "vitaminC": "0"
+    }
+  },
+  {
+    "id": "usda-172217",
+    "name": "Молоко цельное 3,25%",
+    "preparation": "unspecified",
+    "density": null,
+    "nutrition": {
+      "carbohydrate": "4.78",
+      "energy": "61",
+      "fat": "3.27",
+      "protein": "3.15"
+    },
+    "source": {
+      "name": "USDA FoodData Central / SR Legacy",
+      "license": "CC0-1.0",
+      "revision": "2018-04; fetched 2026-10-28; nutrients-v2",
+      "externalId": "172217",
+      "quality": "referenceChecked"
+    },
+    "micronutrients": {
+      "fiber": "0",
+      "sugars": "5.05",
+      "sodium": "43",
+      "calcium": "113",
+      "iron": "0.03",
+      "magnesium": "10",
+      "potassium": "132",
+      "vitaminC": "0"
+    }
+  },
+  {
+    "id": "usda-171287",
+    "name": "Яйцо куриное целое, сырое",
+    "preparation": "raw",
+    "density": null,
+    "nutrition": {
+      "energy": "143",
+      "protein": "12.56",
+      "fat": "9.51",
+      "carbohydrate": "0.72"
+    },
+    "source": {
+      "name": "USDA FoodData Central / SR Legacy",
+      "license": "CC0-1.0",
+      "revision": "2018-04; fetched 2026-10-28; nutrients-v2",
+      "externalId": "171287",
+      "quality": "referenceChecked"
+    },
+    "micronutrients": {
+      "fiber": "0",
+      "sugars": "0.37",
+      "sodium": "142",
+      "calcium": "56",
+      "iron": "1.75",
+      "magnesium": "12",
+      "potassium": "138",
+      "vitaminC": "0"
+    }
+  },
+  {
+    "id": "usda-171413",
+    "name": "Масло оливковое",
+    "preparation": "unspecified",
+    "density": null,
+    "nutrition": {
+      "fat": "100",
+      "carbohydrate": "0",
+      "energy": "884",
+      "protein": "0"
+    },
+    "source": {
+      "name": "USDA FoodData Central / SR Legacy",
+      "license": "CC0-1.0",
+      "revision": "2018-04; fetched 2026-10-28; nutrients-v2",
+      "externalId": "171413",
+      "quality": "referenceChecked"
+    },
+    "micronutrients": {
+      "fiber": "0",
+      "sugars": "0",
+      "sodium": "2",
+      "calcium": "1",
+      "iron": "0.56",
+      "magnesium": "0",
+      "potassium": "1",
+      "vitaminC": "0"
+    }
+  },
+  {
+    "id": "usda-171477",
+    "name": "Куриная грудка без кожи, запечённая",
+    "preparation": "cooked",
+    "density": null,
+    "nutrition": {
+      "fat": "3.57",
+      "carbohydrate": "0",
+      "energy": "165",
+      "protein": "31.02"
+    },
+    "source": {
+      "name": "USDA FoodData Central / SR Legacy",
+      "license": "CC0-1.0",
+      "revision": "2018-04; fetched 2026-10-28; nutrients-v2",
+      "externalId": "171477",
+      "quality": "referenceChecked"
+    },
+    "micronutrients": {
+      "fiber": "0",
+      "sugars": "0",
+      "sodium": "74",
+      "calcium": "15",
+      "iron": "1.04",
+      "magnesium": "29",
+      "potassium": "256",
+      "vitaminC": "0"
+    }
+  },
+  {
+    "id": "usda-171688",
+    "name": "Яблоко с кожурой, сырое",
+    "preparation": "raw",
+    "density": null,
+    "nutrition": {
+      "carbohydrate": "13.81",
+      "energy": "52",
+      "fat": "0.17",
+      "protein": "0.26"
+    },
+    "source": {
+      "name": "USDA FoodData Central / SR Legacy",
+      "license": "CC0-1.0",
+      "revision": "2018-04; fetched 2026-10-28; nutrients-v2",
+      "externalId": "171688",
+      "quality": "referenceChecked"
+    },
+    "micronutrients": {
+      "fiber": "2.4",
+      "sugars": "10.39",
+      "sodium": "1",
+      "calcium": "6",
+      "iron": "0.12",
+      "magnesium": "5",
+      "potassium": "107",
+      "vitaminC": "4.6"
+    }
+  },
+  {
+    "id": "usda-173944",
+    "name": "Банан, сырой",
+    "preparation": "raw",
+    "density": null,
+    "nutrition": {
+      "carbohydrate": "22.84",
+      "energy": "89",
+      "protein": "1.09",
+      "fat": "0.33"
+    },
+    "source": {
+      "name": "USDA FoodData Central / SR Legacy",
+      "license": "CC0-1.0",
+      "revision": "2018-04; fetched 2026-10-28; nutrients-v2",
+      "externalId": "173944",
+      "quality": "referenceChecked"
+    },
+    "micronutrients": {
+      "fiber": "2.6",
+      "sugars": "12.23",
+      "sodium": "1",
+      "calcium": "5",
+      "iron": "0.26",
+      "magnesium": "27",
+      "potassium": "358",
+      "vitaminC": "8.7"
+    }
+  },
+  {
+    "id": "usda-169705",
+    "name": "Овёс, сухой",
+    "preparation": "raw",
+    "density": null,
+    "nutrition": {
+      "energy": "389",
+      "protein": "16.89",
+      "fat": "6.9",
+      "carbohydrate": "66.27"
+    },
+    "source": {
+      "name": "USDA FoodData Central / SR Legacy",
+      "license": "CC0-1.0",
+      "revision": "2018-04; fetched 2026-10-28; nutrients-v2",
+      "externalId": "169705",
+      "quality": "referenceChecked"
+    },
+    "micronutrients": {
+      "fiber": "10.6",
+      "sugars": null,
+      "sodium": "2",
+      "calcium": "54",
+      "iron": "4.72",
+      "magnesium": "177",
+      "potassium": "429",
+      "vitaminC": "0"
+    }
+  },
+  {
+    "id": "usda-169967",
+    "name": "Брокколи варёная без соли",
+    "preparation": "cooked",
+    "density": null,
+    "nutrition": {
+      "energy": "35",
+      "protein": "2.38",
+      "fat": "0.41",
+      "carbohydrate": "7.18"
+    },
+    "source": {
+      "name": "USDA FoodData Central / SR Legacy",
+      "license": "CC0-1.0",
+      "revision": "2018-04; fetched 2026-10-28; nutrients-v2",
+      "externalId": "169967",
+      "quality": "referenceChecked"
+    },
+    "micronutrients": {
+      "fiber": "3.3",
+      "sugars": "1.39",
+      "sodium": "41",
+      "calcium": "40",
+      "iron": "0.67",
+      "magnesium": "21",
+      "potassium": "293",
+      "vitaminC": "64.9"
+    }
+  },
+  {
+    "id": "usda-170567",
+    "name": "Миндаль",
+    "preparation": "raw",
+    "density": null,
+    "nutrition": {
+      "energy": "579",
+      "protein": "21.15",
+      "fat": "49.93",
+      "carbohydrate": "21.55"
+    },
+    "source": {
+      "name": "USDA FoodData Central / SR Legacy",
+      "license": "CC0-1.0",
+      "revision": "2018-04; fetched 2026-10-28; nutrients-v2",
+      "externalId": "170567",
+      "quality": "referenceChecked"
+    },
+    "micronutrients": {
+      "fiber": "12.5",
+      "sugars": "4.35",
+      "sodium": "1",
+      "calcium": "269",
+      "iron": "3.71",
+      "magnesium": "270",
+      "potassium": "733",
+      "vitaminC": "0"
+    }
+  },
+  {
+    "id": "usda-170894",
+    "name": "Йогурт греческий натуральный, обезжиренный",
+    "preparation": "unspecified",
+    "density": null,
+    "nutrition": {
+      "energy": "59",
+      "protein": "10.19",
+      "fat": "0.39",
+      "carbohydrate": "3.6"
+    },
+    "source": {
+      "name": "USDA FoodData Central / SR Legacy",
+      "license": "CC0-1.0",
+      "revision": "2018-04; fetched 2026-10-28; nutrients-v2",
+      "externalId": "170894",
+      "quality": "referenceChecked"
+    },
+    "micronutrients": {
+      "fiber": "0",
+      "sugars": "3.24",
+      "sodium": "36",
+      "calcium": "110",
+      "iron": "0.07",
+      "magnesium": "11",
+      "potassium": "141",
+      "vitaminC": "0"
+    }
+  },
+  {
+    "id": "usda-172421",
+    "name": "Чечевица варёная без соли",
+    "preparation": "cooked",
+    "density": null,
+    "nutrition": {
+      "energy": "116",
+      "protein": "9.02",
+      "fat": "0.38",
+      "carbohydrate": "20.13"
+    },
+    "source": {
+      "name": "USDA FoodData Central / SR Legacy",
+      "license": "CC0-1.0",
+      "revision": "2018-04; fetched 2026-10-28; nutrients-v2",
+      "externalId": "172421",
+      "quality": "referenceChecked"
+    },
+    "micronutrients": {
+      "fiber": "7.9",
+      "sugars": "1.8",
+      "sodium": "2",
+      "calcium": "19",
+      "iron": "3.33",
+      "magnesium": "36",
+      "potassium": "369",
+      "vitaminC": "1.5"
+    }
+  },
+  {
+    "id": "usda-172475",
+    "name": "Тофу твёрдый, с сульфатом кальция",
+    "preparation": "raw",
+    "density": null,
+    "nutrition": {
+      "energy": "144",
+      "protein": "17.27",
+      "fat": "8.72",
+      "carbohydrate": "2.78"
+    },
+    "source": {
+      "name": "USDA FoodData Central / SR Legacy",
+      "license": "CC0-1.0",
+      "revision": "2018-04; fetched 2026-10-28; nutrients-v2",
+      "externalId": "172475",
+      "quality": "referenceChecked"
+    },
+    "micronutrients": {
+      "fiber": "2.3",
+      "sugars": null,
+      "sodium": "14",
+      "calcium": "683",
+      "iron": "2.66",
+      "magnesium": "58",
+      "potassium": "237",
+      "vitaminC": "0.2"
+    }
+  },
+  {
+    "id": "usda-175168",
+    "name": "Лосось атлантический, запечённый",
+    "preparation": "cooked",
+    "density": null,
+    "nutrition": {
+      "energy": "206",
+      "protein": "22.1",
+      "fat": "12.35",
+      "carbohydrate": "0"
+    },
+    "source": {
+      "name": "USDA FoodData Central / SR Legacy",
+      "license": "CC0-1.0",
+      "revision": "2018-04; fetched 2026-10-28; nutrients-v2",
+      "externalId": "175168",
+      "quality": "referenceChecked"
+    },
+    "micronutrients": {
+      "fiber": "0",
+      "sugars": "0",
+      "sodium": "61",
+      "calcium": "15",
+      "iron": "0.34",
+      "magnesium": "30",
+      "potassium": "384",
+      "vitaminC": "3.7"
+    }
+  }
+]
